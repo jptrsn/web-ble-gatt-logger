@@ -1,0 +1,64 @@
+/* Main overlay container */
+.ble-overlay {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  max-height: 90vh;
+  overflow: auto;
+  background: #fefefe; /* light background */
+  color: #111; /* dark text */
+  font-size: 11px;
+  padding: 8px;
+  border-radius: 4px;
+  z-index: 9999;
+  cursor: move; /* indicate draggable */
+  border: 2px solid #ff00ff; /* very bright border */
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  user-select: none;
+}
+
+/* Title of the overlay */
+.ble-overlay-title {
+  margin: 0 0 4px 0;
+  font-weight: bold;
+}
+
+/* Service container */
+.ble-service {
+  margin-bottom: 4px;
+}
+
+/* Service title, clickable for collapse/expand */
+.ble-service-title {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Characteristics list */
+.ble-characteristics {
+  margin-left: 12px;
+}
+
+/* Collapsed state */
+.ble-characteristics.collapsed {
+  display: none;
+}
+
+/* Expanded state */
+.ble-characteristics.expanded {
+  display: block;
+}
+
+/* Individual characteristic */
+.ble-characteristic {
+  font-family: monospace;
+  margin-bottom: 2px;
+  white-space: pre;
+}
+
+/* Characteristic value */
+.ble-characteristic-value {
+  font-family: monospace;
+  display: inline-block;
+  min-width: 40px; /* ensure even spacing for bytes */
+}

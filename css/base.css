@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  padding: 16px;
+  width: 300px;
+  background: #fff;
+  margin: 0;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+h4 {
+  margin-bottom: 4px;
+}
+
+ul {
+  padding-left: 16px;
+}

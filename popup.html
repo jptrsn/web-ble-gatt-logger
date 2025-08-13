@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/button.css">
+  <link rel="stylesheet" href="css/card.css">
+</head>
+<body>
+  <div id="no-device">
+    <h3>BLE GATT Logger</h3>
+    <button id="inject" class="primary-btn">Inject Logger</button>
+    <p class="hint">Open DevTools console for logs.</p>
+  </div>
+
+  <div id="device-info" style="display:none;">
+    <h3>Connected Device</h3>
+    <p><strong>Name:</strong> <span id="dev-name"></span></p>
+    <p><strong>ID:</strong> <span id="dev-id"></span></p>
+    <h4>Services & Characteristics</h4>
+    <ul id="service-list"></ul>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
